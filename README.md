@@ -2,6 +2,13 @@
 
 This project trains a regression-based keypoint detector to localize 32 soccer-field landmarks on 640x640 images using PyTorch. It includes visibility-aware training (ignores invisible/out-of-frame keypoints), a custom keypoint loss optimized for pixel accuracy, learning-rate scheduling, and early stopping.
 
+Quick clone instructions
+
+git clone --recurse-submodules https://github.com/axy1rrfc/keypoint_model.git
+cd keypoint_model
+git lfs install
+git lfs pull
+
 ## Setup
 
 1. Create and activate a Conda environment
