@@ -1,0 +1,13 @@
+# Core
+torch>=2.1.0
+torchvision>=0.16.0
+numpy>=1.23.0
+opencv-python>=4.8.0.76
+matplotlib>=3.7.0
+Pillow>=10.0.0
+
+# COCO annotations
+pycocotools>=2.0.7
+
+# Utilities
+tqdm>=4.66.0
